@@ -1,0 +1,44 @@
+{
+  "appIdToFile": {
+    "app-gmail": "gmail.svg",
+    "app-calendar": "calendar.svg",
+    "app-tasks": "tasks.svg",
+    "app-notes": "notes.svg"
+  },
+  "nameToFile": {
+    "todoist": "todoist.png",
+    "twitter": "twitter.png",
+    "x": "twitter.png",
+    "linkedin": "linkedin.png",
+    "onenote": "onenote.png",
+    "purelymail": "purelymail.svg",
+    "simplenote": "snote.png",
+    "website": "website.png"
+  },
+  "domainToFile": {
+    "x.com": "twitter.png",
+    "twitter.com": "twitter.png",
+    "linkedin.com": "linkedin.png",
+    "todoist.com": "todoist.png",
+    "onenote.com": "onenote.png",
+    "purelymail.com": "purelymail.svg",
+    "simplenote.com": "snote.png"
+  },
+  "uiToFile": {
+    "tiles": "ui-tiles.svg",
+    "apps": "ui-apps.svg",
+    "saved-sites": "ui-sites.svg",
+    "extensions": "ui-extensions.svg",
+    "shortcuts": "ui-shortcuts.svg",
+    "theme-dark": "ui-sun.svg",
+    "theme-light": "ui-moon.svg",
+    "menu": "ui-menu.svg",
+    "workspaces": "ui-workspaces.svg",
+    "lock": "ui-lock.svg",
+    "unlock": "ui-unlock.svg",
+    "collapse": "ui-collapse.svg",
+    "expand": "ui-expand.svg",
+    "edit": "ui-edit.svg",
+    "delete": "ui-trash.svg"
+  }
+}

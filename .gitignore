@@ -1,0 +1,23 @@
+node_modules/
+dist/
+.vscode/
+.idea/
+*.log
+npm-debug.log*
+
+# Local environment and secrets
+.env
+.env.*
+*.pem
+*.key
+*.p12
+*.pfx
+
+# Local Electron/user data exports
+userData/
+workspace-data/
+*.local.json
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
